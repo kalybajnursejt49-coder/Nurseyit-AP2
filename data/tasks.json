@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a710062e-ddd2-43bd-9eb3-903f1718bfdc",
+    "title": "Read Node.js chapter",
+    "status": "todo",
+    "description": "Review HTTP module",
+    "dueDate": "2027-01-10",
+    "createdAt": "2026-12-20T14:41:46.763Z",
+    "updatedAt": "2026-12-20T14:41:46.763Z"
+  },
+  {
+    "id": "83efff7b-e087-44ac-857b-3f4dff99d66a",
+    "title": "Build API routes",
+    "status": "in-progress",
+    "description": "Implement routing",
+    "dueDate": "2027-01-12",
+    "createdAt": "2026-12-20T14:41:46.763Z",
+    "updatedAt": "2026-12-20T14:41:46.763Z"
+  },
+  {
+    "id": "c68c7703-1aa5-4dd7-bd93-9c03fe1e80e6",
+    "title": "Write validation",
+    "status": "done",
+    "description": "Check required fields",
+    "dueDate": "2027-01-08",
+    "createdAt": "2026-12-20T14:41:46.763Z",
+    "updatedAt": "2026-12-20T14:41:46.763Z"
+  },
+  {
+    "id": "25501345-78fe-4a47-86c9-772d3c487c77",
+    "title": "Test in Postman",
+    "status": "todo",
+    "description": "Send API requests",
+    "dueDate": "2027-01-15",
+    "createdAt": "2026-12-20T14:41:46.763Z",
+    "updatedAt": "2026-12-20T14:41:46.763Z"
+  },
+  {
+    "id": "468d0401-a610-4b5d-aa9d-3041583438b2",
+    "title": "Update README",
+    "status": "todo",
+    "description": "Add curl examples",
+    "dueDate": "2027-01-20",
+    "createdAt": "2026-12-20T14:41:46.763Z",
+    "updatedAt": "2026-12-20T14:41:46.763Z"
+  }
+]
